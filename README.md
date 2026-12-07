@@ -72,4 +72,6 @@ Se corrige el cierre explícito de conexiones SQLite en el pipeline y las prueba
 ## Certificación y trazabilidad
 - [Bitácora de ingeniería](docs/BITACORA_EVIDENCIAS.md): fallos, correcciones, resultados y próximos pasos.
 - [Manifiesto SHA-256](docs/evidence/manifest.json): seis ZIP auditados y huellas de las 12 series originales, idénticas entre cuatro expedientes.
-- [Certificación Delta Lake y cinco respuestas de negocio](docs/AGRO04_R2_CERTIFICACION.md): 6/6 tareas, 12/12 controles, 672/672 coincidencias en Silver/Gold/BI base, 1.674 filas BI; máximo redondeo USD 0,005. AGRO05 API directa en curso; schedule permanece pausado. PBIX y demo pendientes.
+- [Certificación Delta Lake y cinco respuestas de negocio](docs/AGRO04_R2_CERTIFICACION.md): 6/6 tareas, 12/12 controles, 672/672 coincidencias en Silver/Gold/BI base, 1.674 filas BI; máximo redondeo USD 0,005. AGRO05 API directa exitosa según registro de consola; schedule permanece pausado. PBIX y demo pendientes.
+
+- [AGRO05 — extracción directa](docs/AGRO05_API_DIRECTA.md): 6/6 tareas, 12/12 controles, 672 observaciones, cero revisiones de valor. Expediente completo pendiente de auditoría; ampliación y calendario aún pendientes.
