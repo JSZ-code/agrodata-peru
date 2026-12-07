@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-06",
+  "timezone": "America/Lima",
+  "archives": [
+    {
+      "filename": "AGRO02_20261206_225505_743_EVIDENCE.zip",
+      "bytes": 1722,
+      "entries": 2,
+      "sha256": "b82f234f36c27686b02b5535b1a200d3ab91d248efa0147932a7b36e01156030",
+      "crc_pass": true,
+      "reported_status": "FAIL"
+    },
+    {
+      "filename": "AGRO02_R2_20261206_225956_881_EVIDENCE.zip",
+      "bytes": 112613,
+      "entries": 44,
+      "sha256": "817a5321f6ed9506db61dfc4247370ab995f1f9c7630b28f8291a252a6c98e2c",
+      "crc_pass": true,
+      "reported_status": "PUBLICATION_AND_LIVE_PASS"
+    },
+    {
+      "filename": "AGRO03_20261206_230950_884_EVIDENCE.zip",
+      "bytes": 15592,
+      "entries": 26,
+      "sha256": "7ddfca782ec53790d67616d8f3b8e01210396195172ce78bedb435819eb26247",
+      "crc_pass": true,
+      "reported_status": "FAIL"
+    },
+    {
+      "filename": "AGRO03_R2_20261206_231637_090_EVIDENCE.zip",
+      "bytes": 25547,
+      "entries": 60,
+      "sha256": "7105765169e31f835c37c2a85df57b99bd4024fe649aeac121880d8623b4f166",
+      "crc_pass": true,
+      "reported_status": "WORKFLOW_BACKUP_CLI_PASS_REVIEW_PENDING"
+    },
+    {
+      "filename": "AGRO04_20261206_232415_803200_EVIDENCE.zip",
+      "bytes": 12629,
+      "entries": 12,
+      "sha256": "11cd111d4fa8f5f2b3c16b045ee1f869fdb9d01390060963b1e71913a337303d",
+      "crc_pass": true,
+      "reported_status": "FAIL"
+    },
+    {
+      "filename": "AGRO04_R2_20261206_233105_306552_EVIDENCE.zip",
+      "bytes": 152094,
+      "entries": 60,
+      "sha256": "baf67a7236255fa38fbda5a8f4b6bd1501c34ef0387c95e48d8e206b437e5802",
+      "crc_pass": true,
+      "reported_status": "DELTA_AND_BI_EXPORT_PASS"
+    }
+  ],
+  "source_snapshot": {
+    "start": "2012-1",
+    "end": "2025-4",
+    "series_sha256": {
+      "PN43512BQ": "0c55a7e7a2c242b12be4891f61bdc7032b54bbb351c24f70939b21a806634d21",
+      "PN43513BQ": "ed901f024482f808bed57985eb6fd377c95756b06232161d72eb27b6dd63023e",
+      "PN43514BQ": "2acce71001305ee31784b5074e79005b78730c23747b74e3963bc606133b3c38",
+      "PN43515BQ": "ba7b9fe5692e91cbafaf3e9e7862df32dae6a95d1ebd154b874dd7be2249ba2d",
+      "PN43516BQ": "5d06e0ebc22e5084d0e6af2b212980448782443bdf41a12e17d938fe165470c2",
+      "PN43517BQ": "5c083ebd5d9de22d47723a5c248d5b7b97bd9bf01abedd4528929b6ae301c4cd",
+      "PN43518BQ": "a14c49e6896e30c33aa42de9bf4b9fb02592b62837d62e841e4de07d4e3ea336",
+      "PN43519BQ": "68fc41602d5a1c4ff6c307d2b3ab0fb43b24941832ec966e6918e8a0ef5138fe",
+      "PN43520BQ": "b4dd1c70d3b8c5e482f7132e8adf8dbf812a939b684372142a976f72c5816676",
+      "PN43521BQ": "15cb22406271f3e707227d8b191935a734cd545c1321819f0e3c034befc3524d",
+      "PN43522BQ": "197e8c4a558b21d9787912d4e4b853ebc9e76baf63ff1d9d36c8866fa0fdd29e",
+      "PN43523BQ": "22d5e7cb45ed40a180fb9483295ad64287d37df3a32ce4704f8eb9770874798f"
+    },
+    "byte_identical_across": [
+      "AGRO02 R2 live",
+      "AGRO03 backup",
+      "AGRO03 R2 backup",
+      "AGRO04 R2 backup"
+    ],
+    "series_count": 12,
+    "observation_count": 672
+  },
+  "publication": {
+    "original_archives": "Retained outside public GitHub; index contains no credentials or private infrastructure logs."
+  }
+}
