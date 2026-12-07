@@ -1,0 +1,19 @@
+test_backfill_gap_rolls_back (test_pipeline.TestContracts.test_backfill_gap_rolls_back) ... ok
+test_backfill_preserves_history (test_pipeline.TestContracts.test_backfill_preserves_history) ... ok
+test_bad_value (test_pipeline.TestContracts.test_bad_value) ... ok
+test_connections_closed_on_success_and_rollback (test_pipeline.TestContracts.test_connections_closed_on_success_and_rollback) ... ok
+test_coverage (test_pipeline.TestContracts.test_coverage) ... ok
+test_duplicate (test_pipeline.TestContracts.test_duplicate) ... ok
+test_idempotence_and_outputs (test_pipeline.TestContracts.test_idempotence_and_outputs) ... ok
+test_inverted (test_pipeline.TestContracts.test_inverted) ... ok
+test_json (test_pipeline.TestContracts.test_json) ... ok
+test_missing_not_zero (test_pipeline.TestContracts.test_missing_not_zero) ... ok
+test_name (test_pipeline.TestContracts.test_name) ... ok
+test_period_formats (test_pipeline.TestContracts.test_period_formats) ... ok
+test_period_invalid (test_pipeline.TestContracts.test_period_invalid) ... ok
+test_quality (test_pipeline.TestContracts.test_quality) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.166s
+
+OK

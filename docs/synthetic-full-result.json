@@ -1,0 +1,27 @@
+{
+  "mode": "synthetic",
+  "fact_rows": 672,
+  "input_checks": {
+    "series": true,
+    "period_coverage": true,
+    "expected_count": true,
+    "not_null": true,
+    "nonnegative_finite": true,
+    "total_reconciliation": true,
+    "primary_reconciliation": true,
+    "positive_primary": true,
+    "positive_total": true
+  },
+  "history_checks": {
+    "series": true,
+    "period_coverage": true,
+    "expected_count": true,
+    "not_null": true,
+    "nonnegative_finite": true,
+    "total_reconciliation": true,
+    "primary_reconciliation": true,
+    "positive_primary": true,
+    "positive_total": true
+  },
+  "note": "Only synthetic local validation; no real source or Databricks execution."
+}
