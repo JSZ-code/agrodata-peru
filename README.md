@@ -1,11 +1,11 @@
 # AGRODATA PERÚ
-Proyecto final de Ingeniería de Datos. Autor: Jose Sayra (repositorio propuesto). Versión 0.1, candidato de desarrollo, no certificación de producción.
+Proyecto final de Ingeniería de Datos. Autor: Jose Sayra (repositorio propuesto). Versión 0.1.1: pipeline local validado con datos reales; certificación Databricks pendiente.
 
 ## Problema
 Convertir series públicas del BCRP sobre exportaciones agropecuarias en indicadores reproducibles para planificación comercial. Cinco preguntas: liderazgo por categoría primaria, crecimiento interanual, estacionalidad trimestral, concentración HHI y composición primarios/manufacturas. No se utilizan datos internos de empresas.
 
 ## Fuente y alcance
-[BCRPData, series trimestrales](https://estadisticas.bcrp.gob.pe/estadisticas/series/trimestrales): PN43512BQ–PN43523BQ, FOB millones USD nominales, Perú, 2012–2025 (672 observaciones esperadas), ampliable a periodos disponibles. Ver `agrodata.py` para catálogo. La API devuelve una serie por solicitud; el contrato exacto de metadata y etiquetas de periodo debe certificarse contra la API real. Se conserva el JSON original, no se atribuye a BCRP ningún resultado sintético.
+[BCRPData, series trimestrales](https://estadisticas.bcrp.gob.pe/estadisticas/series/trimestrales): PN43512BQ–PN43523BQ, FOB millones USD nominales, Perú, 2012–2025 (672 observaciones esperadas), ampliable a periodos disponibles. Ver `agrodata.py` para catálogo. La API devuelve una serie por solicitud; el contrato de metadata y etiquetas de periodo pasó la validación local con la API real en AGRO02 R2. Se conserva el JSON original, no se atribuye a BCRP ningún resultado sintético.
 
 ```mermaid
 flowchart LR
@@ -62,4 +62,8 @@ Pruebas unitarias y E2E SQLite: errores de esquema, fechas, nulos, duplicados, c
 
 ## Corrección v0.1.1
 
-Se corrige el cierre explícito de conexiones SQLite en el pipeline y las pruebas, conservando COMMIT/ROLLBACK. Se agrega una prueba de cierre tanto en éxito como en rollback. CI incluye Windows y Linux con Python 3.12 y 3.13. La certificación real de BCRP y Databricks sigue pendiente.
+Se corrige el cierre explícito de conexiones SQLite en el pipeline y las pruebas, conservando COMMIT/ROLLBACK. Se agrega una prueba de cierre tanto en éxito como en rollback. CI incluye Windows y Linux con Python 3.12 y 3.13. La ejecución local real BCRP pasó el 6 de diciembre de 2026; Databricks sigue pendiente.
+
+
+## Evidencia AGRO02 R2
+[Acta de certificación local y CI](docs/AGRO02_R2_CERTIFICACION.md): 14/14 pruebas Windows, 672 observaciones reales, 9/9 controles de lote, cero cuarentena; matriz CI 4/4 verde verificada en GitHub. Pendiente auditoría de los archivos de evidencia, despliegue y certificación Spark/Delta, orquestación y Power BI.
