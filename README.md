@@ -1,11 +1,11 @@
 # AGRODATA PERÚ
-Proyecto final de Ingeniería de Datos. Autor: Jose Sayra. Versión 0.1.1: pipeline local y ejecución Databricks con respaldo real certificados; actualización desatendida pendiente.
+Proyecto final de Ingeniería de Datos. Autor: Jose Sayra. Versión 0.1.1: pipeline local y ejecución Databricks con respaldo real certificados; extracción directa, ampliación incremental e idempotencia certificadas; disparo por calendario pendiente.
 
 ## Problema
 Convertir series públicas del BCRP sobre exportaciones agropecuarias en indicadores reproducibles para planificación comercial. Cinco preguntas: liderazgo por categoría primaria, crecimiento interanual, estacionalidad trimestral, concentración HHI y composición primarios/manufacturas. No se utilizan datos internos de empresas.
 
 ## Fuente y alcance
-[BCRPData, series trimestrales](https://estadisticas.bcrp.gob.pe/estadisticas/series/trimestrales): PN43512BQ–PN43523BQ, FOB millones USD nominales, Perú, 2012–2025 (672 observaciones esperadas), ampliable a periodos disponibles. Ver `agrodata.py` para catálogo. La API devuelve una serie por solicitud; el contrato de metadata y etiquetas de periodo pasó la validación local con la API real en AGRO02 R2. Se conserva el JSON original, no se atribuye a BCRP ningún resultado sintético.
+[BCRPData, series trimestrales](https://estadisticas.bcrp.gob.pe/estadisticas/series/trimestrales): PN43512BQ–PN43523BQ, FOB millones USD nominales, Perú, 2012–2025 (672 observaciones iniciales), ampliado y certificado hasta 2026-T3 (708 observaciones). Ver `agrodata.py` para catálogo. La API devuelve una serie por solicitud; el contrato de metadata y etiquetas de periodo pasó la validación local con la API real en AGRO02 R2. Se conserva el JSON original, no se atribuye a BCRP ningún resultado sintético.
 
 ```mermaid
 flowchart LR
@@ -75,3 +75,5 @@ Se corrige el cierre explícito de conexiones SQLite en el pipeline y las prueba
 - [Certificación Delta Lake y cinco respuestas de negocio](docs/AGRO04_R2_CERTIFICACION.md): 6/6 tareas, 12/12 controles, 672/672 coincidencias en Silver/Gold/BI base, 1.674 filas BI; máximo redondeo USD 0,005. AGRO05 API directa exitosa según registro de consola; schedule permanece pausado. PBIX y demo pendientes.
 
 - [AGRO05 — extracción directa](docs/AGRO05_API_DIRECTA.md): 6/6 tareas, 12/12 controles, 672 observaciones, cero revisiones de valor. Expediente completo pendiente de auditoría; ampliación y calendario aún pendientes.
+
+- [AGRO05B — ampliación e idempotencia](docs/AGRO05B_INCREMENTAL_CERTIFICACION.md): 708 hechos publicados, 672 históricos intactos, 36 nuevos, 24/24 controles Gold en dos ejecuciones, cero cambios en repetición; disparo por calendario pendiente. La operación mensual será un refresco completo para recoger revisiones BCRP, no un delta estricto.
