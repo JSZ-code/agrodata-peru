@@ -79,3 +79,7 @@ Se corrige el cierre explícito de conexiones SQLite en el pipeline y las prueba
 - [AGRO05B — ampliación e idempotencia](docs/AGRO05B_INCREMENTAL_CERTIFICACION.md): 708 hechos publicados, 672 históricos intactos, 36 nuevos, 24/24 controles Gold en dos ejecuciones, cero cambios en repetición; disparo por calendario certificado posteriormente. La operación mensual será un refresco completo para recoger revisiones BCRP, no un delta estricto.
 
 - [AGRO05C R2 — cierre de programación](docs/AGRO05C_PROGRAMACION.md): 25/25 hashes, 708/708 hechos reconciliados, 12/12 controles, calendario mensual UNPAUSED y bundle sincronizado. Primera ejecución ordinaria prevista el 25/12/2026; pendiente evidencia de esa ejecución.
+
+## Dashboard interactivo
+
+[Descargar y consultar el dashboard HTML](docs/dashboard/index.html): observatorio interactivo autónomo, datos certificados 2012-T1 a 2026-T3 (708 hechos), filtros de año y trimestre. Para ejecutarlo, descargar el archivo HTML y abrirlo en el navegador. El proyecto Power BI editable (PBIP) sigue pendiente de validación en Desktop; no se afirma que esté publicado en Power BI Service. GitHub Pages aún no se ha habilitado.
