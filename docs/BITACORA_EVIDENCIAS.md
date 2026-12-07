@@ -1,6 +1,6 @@
 # Bitácora de ingeniería y evidencias — AGRODATA PERÚ
 
-Fecha: 2026-12-06, America/Lima. El [manifiesto SHA-256](evidence/manifest.json) identifica los seis expedientes originales. Los ZIP permanecen bajo custodia del autor; se publican resultados depurados, no rutas privadas, identificadores de almacenamiento ni credenciales.
+Actualización: 2026-12-07, America/Lima. El [manifiesto SHA-256](evidence/manifest.json) identifica los nueve expedientes auditados. Los ZIP permanecen bajo custodia del autor; se publican resultados depurados, no rutas privadas, identificadores de almacenamiento ni credenciales.
 
 | Ejecución | Resultado | Hallazgo / decisión |
 |---|---|---|
@@ -12,6 +12,8 @@ Fecha: 2026-12-06, America/Lima. El [manifiesto SHA-256](evidence/manifest.json)
 | AGRO04 R2 23:31 | PASS | Comparación exacta bajo DECIMAL(24,8), HALF_UP. |
 | AGRO05 | SUCCESS | Extracción directa desde serverless, 672 filas, 0 revisiones; expediente pendiente de auditoría. |
 | AGRO05B | PASS auditado | Incremento de 36 hechos, 672 históricos intactos y reejecución idéntica (708 hechos). |
+| AGRO05C | SUCCESS Workflow / FAIL auditor | Disparo PERIODIC; auditor Base64 CRLF rechazado, calendario restaurado PAUSED. |
+| AGRO05C R2 | PASS auditado | 708 hechos conciliados, 25/25 hashes, calendario mensual UNPAUSED. |
 
 ## Auditoría independiente de expedientes
 
@@ -26,6 +28,6 @@ AGRO03 y AGRO03 R2: los 12 archivos de respaldo coinciden con los 12 hashes de s
 - [AGRO04 R2](AGRO04_R2_CERTIFICACION.md): Databricks run 121475240561690; seis tareas, 12 controles Gold, 672/672 coincidencias Silver, Gold y BI base; 50 valores normalizados, máximo USD 0,005; cero cuarentena. Las seis vistas exportadas no implican certificación exhaustiva de todas las medidas derivadas.
 
 ## Siguiente acción
-AGRO05 run 175032313745389 terminó SUCCESS según la consola del autor. Ver [acta AGRO05](AGRO05_API_DIRECTA.md). Incremento y reejecución certificados en [AGRO05B](AGRO05B_INCREMENTAL_CERTIFICACION.md). Siguiente: prueba real del disparo por calendario, habilitar frecuencia mensual solo tras reconciliación. Pendientes: HHI de alta precisión, prueba de recuperación y ejecución programada, Power BI, demo y presentación. La salida de consola confirma el éxito reportado, pero no certifica la disponibilidad de nuevos trimestres ni reemplaza la auditoría del expediente.
+AGRO05 run 175032313745389 terminó SUCCESS según la consola del autor. Ver [acta AGRO05](AGRO05_API_DIRECTA.md). Incremento y reejecución certificados en [AGRO05B](AGRO05B_INCREMENTAL_CERTIFICACION.md). Disparo periódico y activación mensual certificados en [AGRO05C R2](AGRO05C_PROGRAMACION.md). Pendientes: HHI de alta precisión en SQL, prueba de recuperación ante fallo del pipeline, primera ejecución mensual ordinaria, Power BI, demo y presentación. La salida de consola confirma el éxito reportado, pero no certifica la disponibilidad de nuevos trimestres ni reemplaza la auditoría del expediente.
  
 AGRO05B: séptimo ZIP auditado, CRC correcto, 59/59 huellas del índice verificadas. Ver acta y manifiesto actualizado.
