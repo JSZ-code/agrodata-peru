@@ -60,6 +60,18 @@
       "reported_status": "INCREMENT_AND_IDEMPOTENCE_PASS_REVIEW_PENDING",
       "verified_index_hashes": 59,
       "files": 60
+    },
+    {
+      "filename": "AGRO05C_20261206_235339_573426_EVIDENCE.zip",
+      "bytes": 27047,
+      "entries": 20,
+      "sha256": "cebe4fa05b634e024d47a370bbc21d49f6bd1e0b33836aea4253cb74dee21009",
+      "crc_pass": true,
+      "verified_index_hashes": 19,
+      "reported_status": "REVIEW_REQUIRED_DO_NOT_RELAUNCH",
+      "workflow_result": "SUCCESS",
+      "trigger": "PERIODIC",
+      "monthly_schedule": "PAUSED"
     }
   ],
   "source_snapshot": {
