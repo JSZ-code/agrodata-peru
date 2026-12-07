@@ -50,6 +50,16 @@
       "sha256": "baf67a7236255fa38fbda5a8f4b6bd1501c34ef0387c95e48d8e206b437e5802",
       "crc_pass": true,
       "reported_status": "DELTA_AND_BI_EXPORT_PASS"
+    },
+    {
+      "filename": "AGRO05B_20261206_234413_289727_EVIDENCE.zip",
+      "bytes": 49504,
+      "entries": 61,
+      "sha256": "50ffd23a26f263aa09821e995c71e55d1ff0b236f669d29035a39cc873043f16",
+      "crc_pass": true,
+      "reported_status": "INCREMENT_AND_IDEMPOTENCE_PASS_REVIEW_PENDING",
+      "verified_index_hashes": 59,
+      "files": 60
     }
   ],
   "source_snapshot": {
@@ -80,5 +90,30 @@
   },
   "publication": {
     "original_archives": "Retained outside public GitHub; index contains no credentials or private infrastructure logs."
+  },
+  "incremental_snapshot": {
+    "start": "2026-1",
+    "end": "2026-3",
+    "source_mode": "api",
+    "series": 12,
+    "new_observations": 36,
+    "historical_unchanged": 672,
+    "published_observations": 708,
+    "repeat_value_or_hash_changes": 0,
+    "active_run": "215850691777202",
+    "series_sha256": {
+      "PN43512BQ": "fa726fc7d7bff2a46e333d2f59e008eb08489639bc1fbdb469d69bd8d86df341",
+      "PN43513BQ": "1699e795094f083b6bd10d79f8d3ef8d9ae9e4cf2463d28ff54e64adf00c5841",
+      "PN43514BQ": "7a469376b37f60f6645e16450a7f98a98e3d334aeed20baa45a09b9e8d7bb5cf",
+      "PN43515BQ": "b91a24ada068bf5448ce7af65c3bdf041bf836f9d475fd254e4cd6a7d190f01a",
+      "PN43516BQ": "9146e40b96aef3a59bd8caa1e793edd5ab5bada846a9fc2cfad9d8d8338ae7cf",
+      "PN43517BQ": "4524f57938c063a7466cbd2d0a23e669ac5f64865b4cfe5d35f80cc7788e4419",
+      "PN43518BQ": "791930d79ca36009bfd65e0d25a230fabc2c3a2f3fd8e27f210e7339dff7e44e",
+      "PN43519BQ": "96220535af70f2290bc97c5e8ba213b21052f3c2160d9adbfbd22d30c6215545",
+      "PN43520BQ": "a18f584c858b6925625c4d6e9f03520665327ed20ba779585b96d213206a617a",
+      "PN43521BQ": "622b25c128b7d4854f4ee5423d2c59a70463f2f373f9f5c7ca045aa9c209e54e",
+      "PN43522BQ": "dab391ea3135a51ce53389193e80533a7086fc19bd1f89133d725a92594aadf6",
+      "PN43523BQ": "1b5b1c394bf35d956cfbf1624655076987c1ffa0acded4dc955aa908589a0ff6"
+    }
   }
 }
