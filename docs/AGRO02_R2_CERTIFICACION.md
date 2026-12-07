@@ -8,10 +8,10 @@
 - Run real: 64e7fba8eb0644c2a2bb26439deb7db5.
 - Commit publicado: e1759242a79612903d3b0383672f1b1c9880b56d.
 - Estado final del ejecutor: PUBLICATION_AND_LIVE_PASS.
-- Evidencia original: AGRO02_R2_20261206_225956_881_EVIDENCE.zip (archivo local; contenido completo aún no recibido por el revisor).
+- Evidencia original: AGRO02_R2_20261206_225956_881_EVIDENCE.zip (archivo recibido y auditado).
 
 ## Verificación independiente mediante GitHub
 CI run [47746148510](https://github.com/JSZ-code/agrodata-peru/actions/runs/47746148510), conclusión success: Ubuntu/Python 3.12, Ubuntu/Python 3.13, Windows/Python 3.12 y Windows/Python 3.13, todos success.
 
 ## Límites de certificación
-La certificación corresponde al motor local y al contrato aplicado a datos reales. El log no incluye los valores analíticos ni permite auditar independientemente todos los bytes crudos. No certifica Delta Lake, el Workflow de Databricks, una ejecución programada ni el dashboard Power BI. Próximo hito: AGRO03, despliegue y ejecución controlada del workflow en Databricks Free Edition, manteniendo el horario pausado hasta obtener evidencia.
+La certificación corresponde al motor local y al contrato aplicado a datos reales. La auditoría posterior del ZIP verificó CRC, los hashes de las 12 respuestas reales y 12 sintéticas, PRAGMA integrity_check de las dos bases y sus conteos. Ver [bitácora](BITACORA_EVIDENCIAS.md) y [manifiesto](evidence/manifest.json). No certifica Delta Lake, el Workflow de Databricks, una ejecución programada ni el dashboard Power BI. Los hitos posteriores se documentan en el acta AGRO04 R2; programación aún pendiente.
