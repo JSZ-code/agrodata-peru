@@ -10,7 +10,7 @@ Fecha: 2026-12-06, America/Lima. El [manifiesto SHA-256](evidence/manifest.json)
 | AGRO03 R2 23:19 | SUCCESS | Catálogo creado por UI con Default Storage; transferencia, bundle y Workflow exitosos. |
 | AGRO04 23:24 | FAIL | Comparador original no aplicaba escala decimal de destino. |
 | AGRO04 R2 23:31 | PASS | Comparación exacta bajo DECIMAL(24,8), HALF_UP. |
-| AGRO05 23:37 | RUNNING | Prueba API directa desde serverless; estado final pendiente. |
+| AGRO05 | SUCCESS | Extracción directa desde serverless, 672 filas, 0 revisiones; expediente pendiente de auditoría. |
 
 ## Auditoría independiente de expedientes
 
@@ -25,4 +25,4 @@ AGRO03 y AGRO03 R2: los 12 archivos de respaldo coinciden con los 12 hashes de s
 - [AGRO04 R2](AGRO04_R2_CERTIFICACION.md): Databricks run 121475240561690; seis tareas, 12 controles Gold, 672/672 coincidencias Silver, Gold y BI base; 50 valores normalizados, máximo USD 0,005; cero cuarentena. Las seis vistas exportadas no implican certificación exhaustiva de todas las medidas derivadas.
 
 ## Siguiente acción
-AGRO05 run 175032313745389 figura RUNNING en captura del autor. No relanzar ni activar schedule. Si la API funciona, certificar incremento y reejecución, verificar publicación y después programar. Si falla por red, conservar puntero anterior y evaluar staging externo automatizado. Pendientes: HHI de alta precisión, prueba de recuperación y ejecución programada, Power BI, demo y presentación. La captura no certifica la ejecución final ni disponibilidad de nuevos trimestres.
+AGRO05 run 175032313745389 terminó SUCCESS según la consola del autor. Ver [acta AGRO05](AGRO05_API_DIRECTA.md). Certificar incremento y reejecución, verificar publicación y después programar; no activar schedule todavía. Pendientes: HHI de alta precisión, prueba de recuperación y ejecución programada, Power BI, demo y presentación. La salida de consola confirma el éxito reportado, pero no certifica la disponibilidad de nuevos trimestres ni reemplaza la auditoría del expediente.
