@@ -10,3 +10,6 @@ Evidencia: salida de consola comunicada por el autor, 2026-12-06 (America/Lima).
 - Pendiente: recepción del expediente, ampliación incremental 2026-T1 a 2026-T3 condicionada a cobertura real de las 12 series, prueba de reejecución, recuperación, programación y evidencia de disparo automático. No se afirma que existan ya los 36 nuevos registros.
 
 La prueba incremental debe comparar contra el snapshot publicado, verificar claves históricas, valores y hashes, y exigir 12 controles y 708 hechos si los tres nuevos trimestres están disponibles. La programación permanece pausada hasta revisar los resultados.
+
+## Cierre de la ampliación
+[AGRO05B auditado](AGRO05B_INCREMENTAL_CERTIFICACION.md): 36 nuevos datos de 2026-T1–T3, 708 hechos publicados y reejecución idéntica. El expediente específico AGRO05 sigue pendiente de recepción; AGRO05B aporta evidencia independiente de extracción directa.
