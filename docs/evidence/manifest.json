@@ -72,6 +72,18 @@
       "workflow_result": "SUCCESS",
       "trigger": "PERIODIC",
       "monthly_schedule": "PAUSED"
+    },
+    {
+      "filename": "AGRO05C_R2_20261207_000230_303186_EVIDENCE.zip",
+      "bytes": 53086,
+      "entries": 26,
+      "sha256": "aae8eaf232564ba476c82c6543b69130e6c452e9c65546f143b92eaa59d0b90b",
+      "crc_pass": true,
+      "verified_index_hashes": 25,
+      "reported_status": "PERIODIC_AND_MONTHLY_ENABLED_PASS_REVIEW_PENDING",
+      "active_run": "1039230564630009",
+      "rows": 708,
+      "monthly_schedule": "UNPAUSED"
     }
   ],
   "source_snapshot": {
